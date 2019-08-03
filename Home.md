@@ -21,7 +21,7 @@ http://localhost:5000/
 ## Response Example
 Welcome to a simple yet powerful calculator by Megasoft
 
-2. Addition
+# Addition
 ## Resource Description
 Computes the sum of 2 numbers
 
@@ -42,7 +42,7 @@ http://localhost:5000/add?argument1=215&argument2=98.42
   "answer": 313.42
 }
 
-3. Subtraction
+# Subtraction
 ## Resource Description
 Computes the difference of 2 numbers
 
@@ -61,7 +61,7 @@ INT/REAL "argument1":<<value>>, "argument1=2":<<value>>
   "answer": 116.58
 }
 
-4. Multiplication
+# Multiplication
 ## Resource Description
 Computes the product of 2 numbers
 
@@ -80,7 +80,7 @@ INT/REAL "argument1":<<value>>, "argument1=2":<<value>>
   "answer": 21160.3
 }
 
-5. Division
+# Division
 ## Resource Description
 Computes the division of 2 numbers
 
@@ -99,7 +99,7 @@ INT/REAL "argument1":<<value>>, "argument1=2":<<value>>
   "answer": 2.18
 }
 
-6. Sqrt
+# Sqrt
 ## Resource Description
 Computes the square root of a number
 
@@ -118,7 +118,7 @@ INT/REAL "value":<<value>>
   "answer": 14.66
 }
 
-7. Crt
+# Crt
 ## Resource Description
 Computes the cubic root of a number
 
@@ -137,7 +137,7 @@ INT/REAL "value":<<value>>
   "answer": 5.99
 }
 
-8. Factorial
+# Factorial
 ## Resource Description
 Computes the factorial of a number
 
@@ -156,7 +156,7 @@ INT "value":<<value>>
   "answer": 24
 }
 
-9. Power
+# Power
 ## Resource Description
 Computes the power of a number to the given number
 
@@ -175,7 +175,7 @@ INT/REAL "argument1":<<value>>, "argument1=2":<<value>>
   "answer": 342.51
 }
 
-10. Modulus
+# Modulus
 ## Resource Description
 Computes the modulus of 2 numbers
 
@@ -194,7 +194,7 @@ INT "argument1":<<value>>, "argument1=2":<<value>>
   "answer": 1
 }
 
-11.Vector Length
+# Vector Length
 ## Resource Description
 Computes the length of a given vector (x,y)
 
@@ -213,7 +213,7 @@ INT "argument1":<<value>>, "argument1=2":<<value>>
   "answer": 23.19
 }
 
-12. Cosine
+# Cosine
 ## Resource Description
 Computes the cosine of an angle (degrees/radians)
 
@@ -232,7 +232,7 @@ TEXT "format":<<value>>, REAL "angle":<<value>>
   "answer": 0.71
 }
 
-13. Sine
+# Sine
 ## Resource Description
 Computes the sine of an angle (degrees/radians)
 
@@ -251,7 +251,7 @@ TEXT "format":<<value>>, REAL "angle":<<value>>
   "answer": 0.5
 }
 
-14. Tan
+# Tan
 ## Resource Description
 Computes the tan of an angle (degrees/radians)
 
@@ -270,7 +270,7 @@ TEXT "format":<<value>>, REAL "angle":<<value>>
   "answer": 1.73
 }
 
-15. Acos
+# Acos
 ## Resource Description
 Computes the cosine inverse of a value and returns the angle in radians
 
@@ -290,7 +290,7 @@ POST /acos
   "format": "radians"
 }
 
-16.Asin
+# Asin
 ## Resource Description
 Computes the sine inverse of a value and returns the angle in radians
 
@@ -310,7 +310,7 @@ POST /asin
   "format": "radians"
 }
 
-17. Atan
+# Atan
 ## Resource Description
 Computes the tan inverse of a value and returns the angle in radians
 
@@ -330,7 +330,7 @@ POST /tan
   "format": "radians"
 }
 
-18. Log
+# Log
 ## Resource Description
 Computes the log of a number for the given base (default base is e)
 
@@ -349,7 +349,7 @@ POST /log
   "answer": 0.37
 }
 
-19. Delete memory register value (MR)
+# Delete memory register value (MR)
 ## Resource Description
 Removes the stored value
 
@@ -368,7 +368,7 @@ None
   "answer": "cleared memory register"
 }
 
-20. Store value in memory register
+# Store value in memory register
 ## Resource Description
 Stores a given value to be used later for computations.
 
@@ -388,7 +388,7 @@ REAL "value":<<value>>
   "status": "successfully stored new value"
 }
 
-21. Display the stored value
+# Display the stored value
 ## Resource Description
 Displays the stored value
 
@@ -407,7 +407,7 @@ None
   "answer": 23.65
 }
 
-22. Using stored value for calculations
+# Using stored value for calculations
 ## Resource Description
 Uses the stored value for add/sub
 
@@ -426,7 +426,7 @@ TEXT "operation":<<text>>; REAL "value":<<value>>
   "answer": 66.85
 }
 
-23. Retrieve records via the specified date
+# Retrieve records via the specified date
 ## Resource Description
 Retrieves the history of all calculations executed on a given day from the sqlite database.
 Writes the output in a csv file.
@@ -447,7 +447,7 @@ The format for date is 'YYYY-MM-DD'.
   "answer": "file successfully created"
 }
 
-24. Retrieve records within the specified dates
+# Retrieve records within the specified dates
 ## Resource Description
 Retrieves the history of all calculations executed within the given dates.
 Writes the output in a csv file.
