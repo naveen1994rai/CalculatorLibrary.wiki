@@ -2,7 +2,7 @@ Welcome to the CalculatorLibrary wiki!
 
 This document contains the description for all the APIs used in this project.
 
-1. Home Page
+# Home Page
 ## Resource Description
 Returns a welcome message "Welcome to a simple yet powerful calculator by Megasoft"
 
