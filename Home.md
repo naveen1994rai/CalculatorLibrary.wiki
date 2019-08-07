@@ -26,7 +26,7 @@ Welcome to a simple yet powerful calculator by Megasoft
 Computes the sum of 2 numbers
 
 ## Endpoint
-POST /add
+GET /add
 
 ## Parameters
 INT/REAL "argument1":<<value>>, "argument1=2":<<value>>
